@@ -1,0 +1,27 @@
+variant;pos;del;styrande_spesifikasjon;kjelde;status
+S-TUPP;P01-P03;Fiberskal;Pressa eggekartong / P02-P03 ca 3 mm tørre;raup-svart/delar/Verkstad.md;K / krymp og mål målast
+S-TUPP;D01-D04;Formverktøy;D01-R2 6 mm fot / D02 / D03 / D04;raup-svart/HOVUDROLLE.md;K / D01-R2 og D02 rapportert printa
+S-TUPP;B01;Botnplate;PETG kandidat / PLA berre passprøve;raup-svart/delar/B01-tupp.stl;K / varme og pasning U
+S-TUPP;B02;Limfot;2 stk med M3-mutter og Ø1.5 × 12 pinne;raup-svart/delar/Verkstad.md;K / fysisk heft U
+S-TUPP;B04;Ballast;2 haldarar og 8 skiver Ø30 × Ø10.5 × 2.5;raup-svart/former/Materialinnkjop.csv;K
+S-TUPP;E04-M01;Kabelbru og nedre filmlist;E04 og M01 etter tupp;raup-svart/HOVUDROLLE.md;K
+S-TUPP;G02-G03;Kabelvern;TPU / 3 delar;raup-svart/HOVUDROLLE.md;K
+S-TUPP;S02-E03;Rotsko og lysberar;SLS PA12;raup-svart/HOVUDROLLE.md;K / varme U
+S-TUPP;OPT;Monitorark;0.30 mm CAD / ca 170 × 222 råemne;raup-svart/former/Materialinnkjop.csv;K / material-ID U
+S-TUPP;LED;Lyskjelde;Häfele Loox5 2093 833.72.055 / 12 V 1 W 2700 K;raup-svart/former/Materialinnkjop.csv;K kandidat / merkedata U
+S-TUPP;PSU;Straum og styring;Häfele Loox5 modell B 833.74.650 / 12 V 20 W / Connect Mesh;raup-svart/former/Materialinnkjop.csv;K kandidat / kompatibilitet U
+S-TUPP;F01;Botnfeste;2 M3 × 8 og N01-mutterar;raup-svart/delar/Verkstad.md;K
+S-TUPP;FOT;Føter;3 × Ø12 × 2;raup-svart/former/Materialinnkjop.csv;K
+H200-A;01;Skal;2.5 mm nominelt / PLA eller fiber;cad/raup_skal.step;K / lokalt rapportminimum 1.17 mm
+H200-A;02;Chassis;1.40 mm spor / 18650-vugge / 0.40 radialklaring;cad/raup_botn_chassis.step;K / pasning U
+H200-A;03;Ballast;S235 5.0 mm / 2 faktiske Ø3.4 DXF-kutt mot 3 i tekst;produksjon/raup_ballast_1til1.dxf;G / STOPP holmønster
+H200-A;04;Celle og kontaktar;18650 1S nominelt Ø18.4 × 65.2 / verna kandidat 3.6 V 3500 mAh;cad/raup_batteri_21700.step;G / STOPP faktisk celle og vern
+H200-A;05;PCB;32 × 14 × 4.8 parameter / lokal STEP 32.55 × 14 × 4.70;cad/raup_drivar_pcb.step;G / STOPP elektrisk skjema og pasning
+H200-A;06A;LED-berar;12 × 5.5 × 107.4 / spor nominelt 8.2 × 0.9 × 95.4;cad/raup_led_berar.step;K/R / stripelengd U
+H200-A;06B;COB;Éin 2700 K kanal / 5 V 8 mm / CRI ≥95 mål / 100 mm kandidat;INNKJOPSPLAN_OG_MONTERING.md;V / STOPP drivarkompatibilitet
+H200-A;07-D1;Monitorfilm;1.0 mm nominell / DXF 139.543 × 194.0 kontur;produksjon/raup_diffusor_1til1.dxf;G / materialprøve U
+H200-A;07-D2;Printdiffusor;0.80 mm / ca 139.6 × 194.0 / alternativ til D1;cad/raup_diffusor_flat.step;K/G / materialprøve U
+H200-A;08;Filmklips;1.60 mm nominelt spor;cad/raup_filmklips.step;K / pasning U
+H200-A;F;Feste og føter;4 føter / magnet eller friksjon / skruar og innsatsar etter kontroll;INNKJOPSPLAN_OG_MONTERING.md;U / STOPP holmønster
+H200-B;05-06B;Tokanals utviklingsalternativ;2200 K og 3500 K / CRI >90 / 4.05 V ladeslutt som eldre BOM-krav;kontroll/raup_BOM.csv;U / ikkje implementert eller validert
+H240+;04-06;Større parameteralternativ;21700 Ø21.2 × 70.5 / PCB 38 × 18 × 5.8 / LED-berar 16 × 7 tverrsnitt;cad/raup_geometri.py;K / separat uverifisert variant

@@ -7,6 +7,7 @@ Dette tillegget er styrande for GK5. Originalane, CAD, produksjonsfiler og rappo
 ## Les i denne rekkjefølgja
 
 - [Produktark — Raup Svart, hovudprosjekt](02_PRODUKTARK.md)
+- [Produktark — H200-A, separat batterikonsept](02B_PRODUKTARK_H200.md)
 - [Teknisk spesifikasjon og kjeldekritikk](01_TEKNISK_SPESIFIKASJON.md)
 - [Variantdelt stykk- og innkjøpsliste](04_STYKKLISTE.csv)
 - [Fysiske prøver og avgjerdspunkt](03_FYSISKE_PROVER.md)

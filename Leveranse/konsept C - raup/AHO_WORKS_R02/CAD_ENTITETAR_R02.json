@@ -1,0 +1,93 @@
+{
+  "source_commit": "b767d53a4d345d3e64dced95eb1b0da2bf4ec17b",
+  "method": "STEP avgrensa entitetar og DXF kuttlag; ikkje B-rep, fysisk eller ny STL-køyring",
+  "step": {
+    "battery": {
+      "blob": "6fec7cc76ca48af5346aa12ac06e4060ef315464",
+      "angle": 22,
+      "axial_span": 65.2,
+      "radii": [
+        9.2,
+        3.2
+      ]
+    },
+    "pcb": {
+      "blob": "b2a9d9616a5ebc6fb3b8b4e4bb3082cfa1331b2d",
+      "angle": 76,
+      "local_span": [
+        32.55,
+        14,
+        4.7
+      ]
+    },
+    "flat": {
+      "blob": "de6a6a9655b7284b112a085afc884409426c4a9e",
+      "thickness": 0.8
+    },
+    "ballast": {
+      "blob": "e13251948324d0c05ac1eb8ac7756ee4cc8f0538",
+      "z": [
+        3.8,
+        8.8
+      ],
+      "radii": [
+        1.7,
+        1.7
+      ]
+    },
+    "chassis": {
+      "blob": "4913e18282823bc54efeab4296f1e3eac7df9fd6",
+      "r1_7_centers_xy": [
+        [
+          -42.962963,
+          -35.555556
+        ],
+        [
+          -31.111111,
+          31.111111
+        ],
+        [
+          13.333333,
+          40
+        ]
+      ],
+      "r5_2_centers_xy": [
+        [
+          -16.296296,
+          40
+        ]
+      ]
+    }
+  },
+  "dxf": {
+    "ballast": {
+      "blob": "2d19d492b2280156fb1a248b8e5ee466673f49a8",
+      "vertices": 2660,
+      "span": [
+        109.695481,
+        112.870881
+      ],
+      "circles_x_y_r": [
+        [
+          -31.111111,
+          31.111111,
+          1.7
+        ],
+        [
+          13.333333,
+          40,
+          1.7
+        ]
+      ],
+      "label_count": 3
+    },
+    "diffuser": {
+      "blob": "986dd6664ef1fb7d17abed99150813f681c61d74",
+      "vertices": 482,
+      "span": [
+        139.543458,
+        194
+      ]
+    }
+  }
+}

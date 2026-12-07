@@ -1,0 +1,124 @@
+{
+  "source_commit": "b767d53a4d345d3e64dced95eb1b0da2bf4ec17b",
+  "status": "Direkte digital vertexkontroll, ikkje fysisk test eller ny STEP-samanstillingskontroll",
+  "unit": "mm",
+  "method": "Binær STL, min/max over alle trekantvertex; lokal XY via invers rotasjon. DXF KUTT_1_1 LWPOLYLINE, min/max. Avrunda til 0.001 mm.",
+  "stl": [
+    {
+      "file": "raup_batteri_21700.stl",
+      "blob": "0009f0d2efb5a36a9d42111416a8524f6b00225a",
+      "triangles": 668,
+      "angle": 22,
+      "global": [
+        66.047,
+        40.96,
+        18.4
+      ],
+      "local": [
+        65.2,
+        18.4,
+        18.4
+      ]
+    },
+    {
+      "file": "raup_drivar_pcb.stl",
+      "blob": "24d42f7bd2bc38f1d13aa3ebdcc612b60374f17b",
+      "triangles": 48,
+      "angle": 76,
+      "global": [
+        21.326,
+        34.436,
+        4.7
+      ],
+      "local": [
+        32.55,
+        14,
+        4.7
+      ]
+    },
+    {
+      "file": "raup_led_berar.stl",
+      "blob": "b076289550bb0475b7f76a42dec9ddfa04b3d30b",
+      "triangles": 1068,
+      "angle": 0,
+      "global": [
+        12,
+        5.5,
+        107.407
+      ],
+      "local": [
+        12,
+        5.5,
+        107.407
+      ]
+    },
+    {
+      "file": "raup_diffusor_flat_P1S.stl",
+      "blob": "7416c51a759b0880c52c17ec5c399ccc3bd5c2d4",
+      "triangles": 3980,
+      "angle": 0,
+      "global": [
+        139.578,
+        194.002,
+        0.8
+      ],
+      "local": [
+        139.578,
+        194.002,
+        0.8
+      ]
+    },
+    {
+      "file": "raup_diffusor.stl",
+      "blob": "cfe7d726d32848a03cafc0a85da44b62c03cba9f",
+      "triangles": 452,
+      "angle": 0,
+      "global": [
+        103.789,
+        45.937,
+        193.994
+      ],
+      "local": [
+        103.789,
+        45.937,
+        193.994
+      ]
+    },
+    {
+      "file": "raup_ballast.stl",
+      "blob": "e3be599925c06e7dbf5354e93f9401dae8e17f48",
+      "triangles": 3858,
+      "angle": 0,
+      "global": [
+        109.23,
+        112.922,
+        5
+      ],
+      "local": [
+        109.23,
+        112.922,
+        5
+      ]
+    }
+  ],
+  "dxf": {
+    "file": "raup_diffusor_1til1.dxf",
+    "blob": "986dd6664ef1fb7d17abed99150813f681c61d74",
+    "layer": "KUTT_1_1",
+    "vertices": 482,
+    "x_min_max": [
+      0,
+      139.54345780423793
+    ],
+    "y_min_max": [
+      6,
+      200
+    ],
+    "size": [
+      139.543,
+      194
+    ],
+    "label": "L=139.5 mm | H=200.0 mm",
+    "note": "H i etiketten er øvre koordinat, ikkje utskoren høgd"
+  }
+}

@@ -1,0 +1,30 @@
+variant;pos;del;mengd;styrande_spesifikasjon;kjelde;status
+SVART-TUPP;P01-P03;fiberskal;1 sett;pressa eggekartong / P02 og P03 mål 3 mm tørr;raup-svart/delar/Verkstad.md;Tørrprøve og krymp
+SVART-TUPP;D01-D04;formverktøy;1 sett;D01-R2 6 mm fot / 3 prosent krymp føresett;raup-svart/former/D01-R2/Kontroll.json;D01/D02 rapportert printa
+SVART-TUPP;B01;botnplate;1;Tupp revisjon / PETG mål / PLA berre prøvemontering;raup-svart/delar/B01-tupp.stl;Passform og varme
+SVART-TUPP;B02;limføter;2;M3 mutter og Ø1.5 x12 pinne;raup-svart/delar/Verkstad.md;Festeprøve
+SVART-TUPP;B04;skivehaldarar;2;8 stålskiver Ø30 x Ø10.5 x2.5 totalt;raup-svart/former/Materialinnkjop.csv;Feste og tipping
+SVART-TUPP;E04/M01;kabelbru og filmlist;1 av kvar;Tupp STL;raup-svart/delar/;Passform
+SVART-TUPP;S02/E03;rotsko og lysberar;1 av kvar;SLS PA12;raup-svart/delar/SLS/;Varme og mekanisk prøve
+SVART-TUPP;G02/G02b/G03;kabelfôring kile kabelauge;1 av kvar;TPU95A;raup-svart/delar/TPU/03-Raup-TPU.3mf;Drag og gnag
+SVART-TUPP;optikk;monitorark;1;0.30 mm CAD / råemne ca 170 x222;raup-svart/former/Materialinnkjop.csv;Mål og identifiser materiale
+SVART-TUPP;E-spot;Häfele 833.72.055;1;12 V DC 1 W 2700 K nominelt / Ø39 x19 / hol Ø35;raup-svart/former/Materialinnkjop.csv;Stadfest aktuell del og passform
+SVART-TUPP;E-forsyning;Häfele 833.74.650;1 sett;ekstern 12 V 20 W med Connect Mesh og nettleidning;raup-svart/former/Materialinnkjop.csv;Kontroller komplett originalsett
+SVART-TUPP;feste;M2/M3 og føter;1 sett;etter Materialinnkjop.csv / 3 føter Ø12 x2 / to M3 x8 for service;raup-svart/former/Materialinnkjop.csv;Tørrprøve
+H200-P;01;skal;1;PLA nominelt 2.5 mm vegg;cad/raup_skal.step;Print og måleprøve
+H200-F;01;skal;1;støypt papirmasse nominelt 2.5 mm;cad/raup_skal.step;Krymp og materialprøve
+H200-P;02;botnchassis;1;PETG / 1.40 mm diffusorspor;cad/raup_botn_chassis.step;Passform og varme
+H200-F;02;botnchassis;1;aluminium 6061 som mål / 1.40 mm diffusorspor;cad/raup_botn_chassis.step;Prosess og varme
+H200-P/F;03;ballast;1;S235JR 5.0 mm / bruk DXF-kontur;produksjon/raup_ballast_1til1.dxf;Mål masse og tipping
+H200-P/F;04A;batteri 18650;1;CAD Ø18.4 x65.2 / verna celle krev nytt val og kontroll;cad/raup_batteri_21700.step;SPERRA
+H200-P/F;04B;kontaktar;1 sett;vel etter faktisk verna celle og kontaktvandring;cad/raup_botn_chassis.step;SPERRA
+H200-P/F;05;drivar og lading;1 sett;CAD kort 32 x14 / konvolutt 32.55 x14 x4.7 / regulert 5 V 1 kanal;cad/raup_drivar_pcb.step;SPERRA
+H200-P/F;06A;LED-berar;1;12 x5.5 x107.407 / spor 8.2 x0.9 x95.407;cad/raup_led_berar.step;Passform
+H200-P/F;06B;LED;1;2700 K Ra>=95 mål / 5 V / 8 mm brei / lengd etter kappesteg og kabelmargin;cad/raup_led_berar.step;SPERRA
+H200-F;07F;optisk ark;1;1.0 mm / DXF 139.543 x194.000;produksjon/raup_diffusor_1til1.dxf;Material-ID og bøy
+H200-P;07P;printa optisk ark;1;transparent PETG / 139.578 x194.002 x0.800;produksjon/raup_diffusor_flat_P1S.stl;Bøy og lys
+H200-P/F;08;klips;1;1.60 mm spor / foring trekkjer frå fri breidd;cad/raup_filmklips.step;Passform
+H200-P/F;09-11;feste;1 sett;M3 og M2.5 må kontrollerast mot materiale / magnetar eller friksjon må prøvast;INNKJOPSPLAN_OG_MONTERING.md;Ikkje frigjeven
+H200-P/F;12;føter;4;lommer Ø10.4 x0.6 / vel ny del eller revider CAD;INNKJOPSPLAN_OG_MONTERING.md;SJ5312 SPERRA
+H200-P/F;13;kabel og isolasjon;1 sett;etter godkjend elektrisk skjema og mekanisk dragavlasting;cad/raup_assembly.step;SPERRA
+H200-TW;05/06B;2-kanals lys og elektronikk;1 sett;2200/3500 K Ra>90 mål / eiga straumsti og styring;kontroll/raup_BOM.csv;UTVIKLING SPERRA

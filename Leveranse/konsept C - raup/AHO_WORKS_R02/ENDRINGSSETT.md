@@ -13,6 +13,6 @@ Kontroll 7.12.2026: main b767d53a4d345d3e64dced95eb1b0da2bf4ec17b; PR #13 fabf2e
 ## Spor
 - #13: https://github.com/lukketsvane/GK5-modul_2/pull/13
 - #14: https://github.com/lukketsvane/GK5-modul_2/pull/14
-- T01→V01/V03/V05; T02→V02; T03→V03/V06; T04→V05; T05→V04; T06→V06B; T07→V07; E01→V08; E02/E03→V09/V10; E04→V11; E05→V08/V10. Originale prøveplanar og historiske loggar blir liggjande i dei respektive PR-ane, ikkje overskrivne.
+- T01→V01/V03/V05; T02→V02; T03→V03/V06; T04→V05; T05→V04; T06→V06B; T07→V07; E01→V08; E02→V09; E03→V10; E04→V11; E05→V06/V08. Originale prøveplanar og historiske loggar blir liggjande i dei respektive PR-ane, ikkje overskrivne.
 - CAD_MALING.json er identisk med R01-målesettet; kontroller_cad.py er same algoritme med oppdatert køyringssti. kontroller_step_dxf.py byggjer på GK5-01 med nye radius-, kuttlag- og hashkontrollar. Ingen ny full CAD-kjerne, slicer eller fysisk køyring.
 - Endringssettet legg berre til denne mappa. CAD-endringane i BALLAST_OG_FOT.md er spesifisert, ikkje implementert.

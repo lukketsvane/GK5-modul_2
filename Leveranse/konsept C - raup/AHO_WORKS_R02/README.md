@@ -14,4 +14,4 @@
 | [STEP/DXF-funn R02](CAD_ENTITETAR_R02.json) / [skript](kontroller_step_dxf.py) | Avgrensa entitetskontroll, pinna filhashar |
 | [Leverandørdata](LEVERANDORAR.md) | R01-kjelder og innkjøpssperrer |
 | [Endringssett](ENDRINGSSETT.md) | Kjelde- og avgjerdsspor |
-SVART-TUPP er hovudprosjekt etter HOVUDROLLE.md. H200-P/F/TW og H240+ er eigne utviklingsspor. Ingen fysisk validering påstått. Ikkje energiset uavklarte system, og ikkje bestill H200-ballast frå historisk DXF. Vis straumlaust dersom trygg funksjon ikkje er dokumentert. Ingen sal/sertifisering.
+SVART-TUPP er hovudprosjekt etter [HOVUDROLLE](../raup-svart/HOVUDROLLE.md). H200-P/F/TW og H240+ er eigne utviklingsspor. Ingen fysisk validering påstått. Ikkje energiset uavklarte system, og ikkje bestill H200-ballast frå historisk DXF. Vis straumlaust dersom trygg funksjon ikkje er dokumentert. Ingen sal/sertifisering.

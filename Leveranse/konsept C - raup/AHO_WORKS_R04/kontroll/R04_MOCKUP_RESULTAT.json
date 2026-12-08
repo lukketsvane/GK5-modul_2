@@ -1,0 +1,211 @@
+{
+  "scope": "static digital mockup, not production release",
+  "battery": {
+    "distance_to_shell_mm": 0.6850541698250034,
+    "distance_to_chassis_mm": 0.09999999263637568,
+    "distance_to_pcb_mm": 14.591747372267655,
+    "distance_to_led_mm": 21.158767159578602,
+    "distance_to_clip_mm": 35.47731970390827,
+    "distance_to_diffuser_mm": 27.099349085669136,
+    "centered_contact_envelope": [
+      {
+        "length_mm": 71.4,
+        "extension_per_end_mm": 1.0,
+        "overlap_mm3": {
+          "shell": 0.0,
+          "chassis": 0.0,
+          "pcb": 0.0,
+          "led": 0.0,
+          "clip": 0.0,
+          "diffuser": 0.0
+        }
+      },
+      {
+        "length_mm": 73.4,
+        "extension_per_end_mm": 2.0,
+        "overlap_mm3": {
+          "shell": 0.032064309575653316,
+          "chassis": 0.0,
+          "pcb": 0.0,
+          "led": 0.0,
+          "clip": 0.0,
+          "diffuser": 0.0
+        }
+      },
+      {
+        "length_mm": 75.4,
+        "extension_per_end_mm": 3.0,
+        "overlap_mm3": {
+          "shell": 1.3309897541687723,
+          "chassis": 0.0,
+          "pcb": 0.0,
+          "led": 0.0,
+          "clip": 0.0,
+          "diffuser": 0.0
+        }
+      },
+      {
+        "length_mm": 77.4,
+        "extension_per_end_mm": 4.0,
+        "overlap_mm3": {
+          "shell": 5.630555785840701,
+          "chassis": 0.0,
+          "pcb": 0.0,
+          "led": 0.0,
+          "clip": 0.0,
+          "diffuser": 0.0
+        }
+      },
+      {
+        "length_mm": 79.4,
+        "extension_per_end_mm": 5.0,
+        "overlap_mm3": {
+          "shell": 14.2227780565826,
+          "chassis": 0.0,
+          "pcb": 0.0,
+          "led": 0.0,
+          "clip": 0.0,
+          "diffuser": 0.0
+        }
+      }
+    ]
+  },
+  "fasteners": [
+    {
+      "hole": 1,
+      "xy_mm": [
+        -31.111111111111,
+        31.111111111111
+      ],
+      "parts": {
+        "shaft": {
+          "chassis": 0.0,
+          "shell": 0.0,
+          "pcb": 0.0,
+          "led": 0.0,
+          "clip": 0.0,
+          "diffuser": 0.0,
+          "ballast_R04": 0.0,
+          "qr_cell": 2.4302613628749836
+        },
+        "head_envelope": {
+          "chassis": 0.0,
+          "shell": 0.0,
+          "pcb": 0.0,
+          "led": 0.0,
+          "clip": 0.0,
+          "diffuser": 0.0,
+          "ballast_R04": 0.0,
+          "qr_cell": 0.0
+        },
+        "washer": {
+          "chassis": 0.0,
+          "shell": 0.0,
+          "pcb": 0.0,
+          "led": 0.0,
+          "clip": 0.0,
+          "diffuser": 0.0,
+          "ballast_R04": 0.0,
+          "qr_cell": 0.0
+        },
+        "nut_envelope": {
+          "chassis": 0.0,
+          "shell": 0.0,
+          "pcb": 0.0,
+          "led": 0.0,
+          "clip": 0.0,
+          "diffuser": 0.0,
+          "ballast_R04": 0.0,
+          "qr_cell": 0.0
+        },
+        "socket_clearance": {
+          "chassis": 0.0,
+          "shell": 0.0,
+          "pcb": 0.0,
+          "led": 0.0,
+          "clip": 0.0,
+          "diffuser": 0.0,
+          "ballast_R04": 0.0,
+          "qr_cell": 776.2705593210399
+        }
+      },
+      "washer_support_area_mm2": 29.405307237600596,
+      "washer_nominal_ring_area_mm2": 29.40530723760046
+    },
+    {
+      "hole": 2,
+      "xy_mm": [
+        13.333333333333,
+        40
+      ],
+      "parts": {
+        "shaft": {
+          "chassis": 0.0,
+          "shell": 0.0,
+          "pcb": 0.0,
+          "led": 0.0,
+          "clip": 0.0,
+          "diffuser": 0.0,
+          "ballast_R04": 0.0,
+          "qr_cell": 0.0
+        },
+        "head_envelope": {
+          "chassis": 0.0,
+          "shell": 0.0,
+          "pcb": 0.0,
+          "led": 0.0,
+          "clip": 0.0,
+          "diffuser": 0.0,
+          "ballast_R04": 0.0,
+          "qr_cell": 0.0
+        },
+        "washer": {
+          "chassis": 0.0,
+          "shell": 0.0,
+          "pcb": 0.0,
+          "led": 0.0,
+          "clip": 0.0,
+          "diffuser": 0.0,
+          "ballast_R04": 0.0,
+          "qr_cell": 0.0
+        },
+        "nut_envelope": {
+          "chassis": 0.0,
+          "shell": 0.0,
+          "pcb": 0.0,
+          "led": 0.0,
+          "clip": 0.0,
+          "diffuser": 0.0,
+          "ballast_R04": 0.0,
+          "qr_cell": 0.0
+        },
+        "socket_clearance": {
+          "chassis": 0.0,
+          "shell": 0.0,
+          "pcb": 0.0,
+          "led": 0.0,
+          "clip": 0.0,
+          "diffuser": 0.0,
+          "ballast_R04": 0.0,
+          "qr_cell": 474.8910556301798
+        }
+      },
+      "washer_support_area_mm2": 29.405307237600596,
+      "washer_nominal_ring_area_mm2": 29.40530723760046
+    }
+  ],
+  "exports": [
+    {
+      "file": "H200_R04_DIGITAL_MOCKUP.step",
+      "solid_count": 12,
+      "valid": true,
+      "git_blob": "56d46ff72de571b286b92514e42635bb52b36d28"
+    },
+    {
+      "file": "H200_ballast_R04_STRAUMLAUS_PASSFORM.stl",
+      "git_blob": "611a6bcff83ec550468a1c24ffd29f3b1bb386c1",
+      "use": "plastic mockup only"
+    }
+  ],
+  "completed": true
+}

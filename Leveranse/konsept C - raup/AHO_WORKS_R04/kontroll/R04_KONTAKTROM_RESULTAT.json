@@ -1,0 +1,48 @@
+{
+  "status": "diagnostic, dry mockup only, not electrically approved",
+  "shift_local_xyz_mm": [
+    0.5,
+    -0.5,
+    1.5
+  ],
+  "envelope_mm": [
+    73.4,
+    18.9,
+    18.9
+  ],
+  "exports": [
+    {
+      "name": "H200_R04_KONTAKTROM_KANDIDAT.step",
+      "solids": 12,
+      "blob": "3493b857a6ee0b000b7b4bb1c93031d716665f16"
+    },
+    {
+      "name": "H200_R04_KONTAKTROM_DUMMY_73_4.stl",
+      "blob": "06a90836bce87e814679105f8b1623b10a25cabc"
+    },
+    {
+      "name": "H200_R04_SHIM_PROVEEMNE.step",
+      "solids": 1,
+      "blob": "9d9a8e2e6579b438c3f068ea7e768431224f44d6"
+    },
+    {
+      "name": "H200_R04_SHIM_PROVEEMNE.stl",
+      "blob": "9fcde800a95203df10aa4ca11eabc20598f2a1b3"
+    }
+  ],
+  "shim": {
+    "valid": true,
+    "volume_mm3": 209.64935836387687,
+    "overlap_mm3": {
+      "shell": 0.0,
+      "chassis": 0.0,
+      "pcb": 0.0,
+      "led": 0.0,
+      "clip": 0.0,
+      "diffuser": 0.0,
+      "ballast": 0.0,
+      "dummy": 0.0
+    },
+    "status": "geometry only; removable trial, no retention or material approval"
+  }
+}

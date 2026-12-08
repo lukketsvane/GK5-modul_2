@@ -1,0 +1,167 @@
+{
+  "status": "diagnostic; no cradle redesign, contact selection or physical approval",
+  "rows": [
+    {
+      "local_shift_xyz_mm": [
+        0,
+        0,
+        1.0
+      ],
+      "contact_envelope_length_mm": 73.4,
+      "diameter_mm": 18.9,
+      "overlap_mm3": {
+        "shell": 0.0320643095755266,
+        "chassis": 0.0,
+        "pcb": 0.0,
+        "led": 0.0,
+        "clip": 0.0,
+        "diffuser": 0.0,
+        "shaft1": 0.0
+      }
+    },
+    {
+      "local_shift_xyz_mm": [
+        0,
+        0,
+        1.5
+      ],
+      "contact_envelope_length_mm": 73.4,
+      "diameter_mm": 18.9,
+      "overlap_mm3": {
+        "shell": 0.03206430958248174,
+        "chassis": 0.0,
+        "pcb": 0.0,
+        "led": 0.0,
+        "clip": 0.0,
+        "diffuser": 0.0,
+        "shaft1": 0.0
+      }
+    },
+    {
+      "local_shift_xyz_mm": [
+        0,
+        -0.5,
+        1.0
+      ],
+      "contact_envelope_length_mm": 73.4,
+      "diameter_mm": 18.9,
+      "overlap_mm3": {
+        "shell": 0.0,
+        "chassis": 0.0,
+        "pcb": 0.0,
+        "led": 0.0,
+        "clip": 0.0,
+        "diffuser": 0.0,
+        "shaft1": 0.0
+      },
+      "minimum_distance_mm": {
+        "shell": 0.33624174580681476,
+        "chassis": 0.7345708670549466,
+        "pcb": 12.92809134214016,
+        "led": 20.65876715957897,
+        "clip": 34.634143915999324,
+        "diffuser": 26.59934908566915,
+        "shaft1": 0.5518603891905389
+      }
+    },
+    {
+      "local_shift_xyz_mm": [
+        0,
+        -1,
+        1.5
+      ],
+      "contact_envelope_length_mm": 73.4,
+      "diameter_mm": 18.9,
+      "overlap_mm3": {
+        "shell": 0.0,
+        "chassis": 0.0,
+        "pcb": 0.0,
+        "led": 0.0,
+        "clip": 0.0,
+        "diffuser": 0.0,
+        "shaft1": 0.0
+      },
+      "minimum_distance_mm": {
+        "shell": 0.4130655841415729,
+        "chassis": 0.9836942460042514,
+        "pcb": 12.71409567559355,
+        "led": 20.15876715957975,
+        "clip": 34.1398212266521,
+        "diffuser": 26.099349085669182,
+        "shaft1": 1.0728377070452932
+      }
+    },
+    {
+      "local_shift_xyz_mm": [
+        -0.5,
+        -0.5,
+        1.5
+      ],
+      "contact_envelope_length_mm": 73.4,
+      "diameter_mm": 18.9,
+      "overlap_mm3": {
+        "shell": 0.0,
+        "chassis": 0.0,
+        "pcb": 0.0,
+        "led": 0.0,
+        "clip": 0.0,
+        "diffuser": 0.0,
+        "shaft1": 0.0
+      },
+      "minimum_distance_mm": {
+        "shell": 0.12926531057746818,
+        "chassis": 1.1854113986766561,
+        "pcb": 12.673748786620894,
+        "led": 20.658767159578606,
+        "clip": 34.563023870579805,
+        "diffuser": 26.599349085669147,
+        "shaft1": 1.051771814549138
+      }
+    },
+    {
+      "local_shift_xyz_mm": [
+        0.5,
+        -0.5,
+        1.5
+      ],
+      "contact_envelope_length_mm": 73.4,
+      "diameter_mm": 18.9,
+      "overlap_mm3": {
+        "shell": 0.0,
+        "chassis": 0.0,
+        "pcb": 0.0,
+        "led": 0.0,
+        "clip": 0.0,
+        "diffuser": 0.0,
+        "shaft1": 0.0
+      },
+      "minimum_distance_mm": {
+        "shell": 0.525085028752355,
+        "chassis": 1.1854113986766572,
+        "pcb": 13.401959113458467,
+        "led": 20.65876715958075,
+        "clip": 34.712217035050145,
+        "diffuser": 26.599349085669175,
+        "shaft1": 1.051771814549138
+      }
+    },
+    {
+      "local_shift_xyz_mm": [
+        0,
+        0,
+        2.0
+      ],
+      "contact_envelope_length_mm": 73.4,
+      "diameter_mm": 18.9,
+      "overlap_mm3": {
+        "shell": 0.0320643095765681,
+        "chassis": 0.0,
+        "pcb": 0.0,
+        "led": 0.0,
+        "clip": 0.0,
+        "diffuser": 0.0,
+        "shaft1": 0.0
+      }
+    }
+  ]
+}

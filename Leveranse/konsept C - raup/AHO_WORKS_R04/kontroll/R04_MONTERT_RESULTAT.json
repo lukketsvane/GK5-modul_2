@@ -1,0 +1,734 @@
+{
+  "source_commit": "b767d53a4d345d3e64dced95eb1b0da2bf4ec17b",
+  "assembly_blob": "8f574cd0911e608bcc93704c2f49594ab9504197",
+  "method": "actual assembly solids; bbox matches individual source except shell +3mm Z; B-rep common, adaptive + triangulated volume of positives; threshold .01 mm3",
+  "threshold_mm3": 0.01,
+  "parts": [
+    {
+      "name": "shell",
+      "valid": true,
+      "bbox_mm": [
+        -71.28675549889829,
+        -59.013507811071975,
+        2.999999899999993,
+        71.97802542465737,
+        67.42072022047029,
+        148.7407692509091
+      ],
+      "adaptive_volume_mm3": 160903.61044497674,
+      "center_mm": [
+        -7.504916616087549,
+        16.149869570638284,
+        73.15799255889046
+      ]
+    },
+    {
+      "name": "chassis",
+      "valid": true,
+      "bbox_mm": [
+        -70.52178032820352,
+        -58.24868308121436,
+        -1.000000004440892e-07,
+        63.49973430883531,
+        66.61818544731578,
+        13.563508226963
+      ],
+      "adaptive_volume_mm3": 29297.936849866725,
+      "center_mm": [
+        -32.84907417677086,
+        -8.357166724249055,
+        2.175850796144595
+      ]
+    },
+    {
+      "name": "ballast",
+      "valid": true,
+      "bbox_mm": [
+        -64.46619926761707,
+        -52.28072996145264,
+        3.7999999,
+        44.7737071201735,
+        60.65225151740019,
+        8.8000001
+      ],
+      "adaptive_volume_mm3": 21601.530414056906,
+      "center_mm": [
+        -20.80718232505894,
+        10.65698985456464,
+        6.299999999999999
+      ]
+    },
+    {
+      "name": "cell",
+      "valid": true,
+      "bbox_mm": [
+        -39.59850024423,
+        19.257733592626565,
+        12.5,
+        26.448590995984407,
+        60.21781717659127,
+        30.9
+      ],
+      "adaptive_volume_mm3": 17009.738732631373,
+      "center_mm": [
+        -6.494922621808194,
+        39.77011041244858,
+        21.700000000000006
+      ]
+    },
+    {
+      "name": "pcb",
+      "valid": true,
+      "bbox_mm": [
+        -61.033190783890234,
+        -26.1070737785,
+        12.6,
+        -39.707549956831286,
+        8.329296000727828,
+        17.3
+      ],
+      "adaptive_volume_mm3": 1121.7249999998526,
+      "center_mm": [
+        -49.94859842455686,
+        -7.197254010341951,
+        14.18653301834258
+      ]
+    },
+    {
+      "name": "led",
+      "valid": true,
+      "bbox_mm": [
+        8.814814814815,
+        7.768518518519,
+        3.5,
+        20.814814814815,
+        13.268518518519,
+        110.9074074074
+      ],
+      "adaptive_volume_mm3": 5969.588873901234,
+      "center_mm": [
+        14.814814814814781,
+        10.691636365024209,
+        57.45863630536236
+      ]
+    },
+    {
+      "name": "clip",
+      "valid": true,
+      "bbox_mm": [
+        -35.757059187446075,
+        -36.474742876882274,
+        3.2999999,
+        -24.31736682301406,
+        -16.649454025512476,
+        23.703703803704006
+      ],
+      "adaptive_volume_mm3": 1278.9449340844092,
+      "center_mm": [
+        -30.305264872398286,
+        -26.484157763342008,
+        13.157296682220572
+      ]
+    },
+    {
+      "name": "diffuser",
+      "valid": true,
+      "bbox_mm": [
+        -32.40522677767,
+        -42.33677570001016,
+        6.002509722957317,
+        71.38370875760805,
+        3.5999824178237425,
+        199.9996853305288
+      ],
+      "adaptive_volume_mm3": 24617.589160378004,
+      "center_mm": [
+        18.56870989891692,
+        -10.82841508042716,
+        99.61485059768614
+      ]
+    }
+  ],
+  "assembly_pairs": [
+    {
+      "a": "shell",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "shell",
+      "b": "ballast",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "shell",
+      "b": "cell",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "shell",
+      "b": "pcb",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "shell",
+      "b": "led",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "shell",
+      "b": "clip",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "shell",
+      "b": "diffuser",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ballast",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "cell",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "pcb",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "led",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "clip",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "diffuser",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ballast",
+      "b": "cell",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ballast",
+      "b": "pcb",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ballast",
+      "b": "led",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ballast",
+      "b": "clip",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ballast",
+      "b": "diffuser",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "cell",
+      "b": "pcb",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "cell",
+      "b": "led",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "cell",
+      "b": "clip",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "cell",
+      "b": "diffuser",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "pcb",
+      "b": "led",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "pcb",
+      "b": "clip",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "pcb",
+      "b": "diffuser",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "led",
+      "b": "clip",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "led",
+      "b": "diffuser",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "clip",
+      "b": "diffuser",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    }
+  ],
+  "candidate_pairs": [
+    {
+      "a": "ballast_R04",
+      "b": "shell",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ballast_R04",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ballast_R04",
+      "b": "cell",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ballast_R04",
+      "b": "pcb",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ballast_R04",
+      "b": "led",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ballast_R04",
+      "b": "clip",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ballast_R04",
+      "b": "diffuser",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    }
+  ],
+  "envelope_pairs": [
+    {
+      "a": "qr_cell",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "qr_cell",
+      "b": "shell",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "qr_cell",
+      "b": "ballast_R04",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "qr_cell",
+      "b": "pcb",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "qr_cell",
+      "b": "led",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "qr_cell",
+      "b": "diffuser",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "qr_cell",
+      "b": "clip",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "adafruit",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "adafruit",
+      "b": "shell",
+      "status": "OVERLAP",
+      "overlap_mm3": 140.8638556461478,
+      "mesh_overlap_mm3": 140.89590973920997
+    },
+    {
+      "a": "adafruit",
+      "b": "ballast_R04",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "adafruit",
+      "b": "cell",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "adafruit",
+      "b": "led",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "adafruit",
+      "b": "diffuser",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "adafruit",
+      "b": "clip",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "seat1",
+      "b": "chassis",
+      "status": "OVERLAP",
+      "overlap_mm3": 2.450834968881738,
+      "mesh_overlap_mm3": 2.4506724541230027
+    },
+    {
+      "a": "foot1",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "foot1",
+      "b": "shell",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "seat2",
+      "b": "chassis",
+      "status": "OVERLAP",
+      "overlap_mm3": 2.4508349688817375,
+      "mesh_overlap_mm3": 2.4506724541229983
+    },
+    {
+      "a": "foot2",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "foot2",
+      "b": "shell",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "seat3",
+      "b": "chassis",
+      "status": "OVERLAP",
+      "overlap_mm3": 2.450834968881738,
+      "mesh_overlap_mm3": 2.4506724541229965
+    },
+    {
+      "a": "foot3",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "foot3",
+      "b": "shell",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "seat4",
+      "b": "chassis",
+      "status": "OVERLAP",
+      "overlap_mm3": 2.4508349688817375,
+      "mesh_overlap_mm3": 2.4506724541229925
+    },
+    {
+      "a": "foot4",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "foot4",
+      "b": "shell",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "shaft1",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "shaft1",
+      "b": "ballast_R04",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "head1",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "washer1",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "washer1",
+      "b": "cell",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "washer1",
+      "b": "pcb",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "washer1",
+      "b": "led",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "washer1",
+      "b": "clip",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "washer1",
+      "b": "shell",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "washer1",
+      "b": "diffuser",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "nut1",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "nut1",
+      "b": "cell",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "nut1",
+      "b": "pcb",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "nut1",
+      "b": "led",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "nut1",
+      "b": "clip",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "nut1",
+      "b": "shell",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "nut1",
+      "b": "diffuser",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "shaft2",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "shaft2",
+      "b": "ballast_R04",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "head2",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "washer2",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "washer2",
+      "b": "cell",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "washer2",
+      "b": "pcb",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "washer2",
+      "b": "led",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "washer2",
+      "b": "clip",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "washer2",
+      "b": "shell",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "washer2",
+      "b": "diffuser",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "nut2",
+      "b": "chassis",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "nut2",
+      "b": "cell",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "nut2",
+      "b": "pcb",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "nut2",
+      "b": "led",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "nut2",
+      "b": "clip",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "nut2",
+      "b": "shell",
+      "status": "NO_SOLID_COMMON",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "nut2",
+      "b": "diffuser",
+      "status": "DISJOINT_BBOX",
+      "overlap_mm3": 0.0
+    }
+  ],
+  "completed": true
+}

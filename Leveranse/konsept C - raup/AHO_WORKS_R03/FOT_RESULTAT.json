@@ -1,0 +1,37 @@
+{
+  "source_commit": "b767d53a4d345d3e64dced95eb1b0da2bf4ec17b",
+  "source_blob": "4913e18282823bc54efeab4296f1e3eac7df9fd6",
+  "bottom_face": 15780,
+  "outer_loop": 15782,
+  "method": "trimmed STEP edge samples, 4580 points, 2 mm grid, maximize 4-point support polygon",
+  "centers_xy_mm": [
+    [
+      -44,
+      -52
+    ],
+    [
+      34,
+      -2
+    ],
+    [
+      28,
+      60
+    ],
+    [
+      -52,
+      18
+    ]
+  ],
+  "diameter_mm": 7.9,
+  "height_mm": 2.2,
+  "center_boundary_clearance_mm": [
+    5.689060800727021,
+    6.923630185741176,
+    5.638979170701639,
+    5.62510836994057
+  ],
+  "nominal_min_edge_margin_mm": 1.6751083699405696,
+  "support_polygon_mm2": 5536,
+  "full_3d_check": false,
+  "physical_validation": false
+}
